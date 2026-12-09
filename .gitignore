@@ -1,0 +1,41 @@
+# Flutter и Dart
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+coverage/
+doc/api/
+*.iml
+.idea/
+.history
+*.swp
+
+# Android
+/android/local.properties
+/android/key.properties
+*.jks
+*.keystore
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Секреты, локальные базы и выгрузки
+.env
+.env.*
+*.log
+logs/
+*.sqlite
+*.sqlite3
+*.db
+*.bak
+backup-*.json
+export-*.csv
+
+# Прочее
+.DS_Store
+.vscode/
+app.*.symbols
+app.*.map.json
