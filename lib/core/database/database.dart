@@ -48,6 +48,32 @@ class AppDatabase extends _$AppDatabase {
     },
     beforeOpen: (OpeningDetails details) async {
       await customStatement('PRAGMA foreign_keys = ON');
+      await _createCurrentTheoryView();
     },
   );
+
+  Future<void> _createCurrentTheoryView() {
+    return customStatement('''
+CREATE VIEW IF NOT EXISTS v_theory_current AS
+SELECT
+  t.*,
+  c.id                 AS current_check_id,
+  c.checked_at         AS last_checked_at,
+  c.status             AS current_status,
+  c.accuracy           AS current_accuracy,
+  c.deadline_compliance,
+  COALESCE(c.status, 'not_checked') AS theory_status,
+  CASE
+    WHEN t.deadline_date < date('now')
+     AND (c.status IS NULL OR c.status = 'needs_clarification')
+    THEN 1 ELSE 0
+  END                  AS is_overdue
+FROM theories t
+LEFT JOIN theory_checks c
+  ON c.id = (SELECT id FROM theory_checks
+             WHERE theory_id = t.id
+             ORDER BY checked_at DESC, id DESC
+             LIMIT 1)
+''');
+  }
 }
