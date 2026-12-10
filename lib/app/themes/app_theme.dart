@@ -10,15 +10,16 @@ abstract final class AppTheme {
   static ThemeData dark() => _build(AppPalette.dark, Brightness.dark);
 
   static ThemeData _build(AppPalette palette, Brightness brightness) {
-    final ColorScheme scheme = ColorScheme.fromSeed(
-      seedColor: palette.accent,
-      brightness: brightness,
-    ).copyWith(
-      primary: palette.accent,
-      onPrimary: palette.surface,
-      surface: palette.surface,
-      onSurface: palette.textPrimary,
-    );
+    final ColorScheme scheme =
+        ColorScheme.fromSeed(
+          seedColor: palette.accent,
+          brightness: brightness,
+        ).copyWith(
+          primary: palette.accent,
+          onPrimary: palette.surface,
+          surface: palette.surface,
+          onSurface: palette.textPrimary,
+        );
 
     return ThemeData(
       brightness: brightness,

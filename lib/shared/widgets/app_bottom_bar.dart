@@ -26,10 +26,7 @@ class AppBottomBar extends StatelessWidget {
       decoration: BoxDecoration(
         color: palette.surface,
         border: Border(
-          top: BorderSide(
-            color: palette.divider,
-            width: AppSizes.borderWidth,
-          ),
+          top: BorderSide(color: palette.divider, width: AppSizes.borderWidth),
         ),
       ),
       child: SafeArea(
@@ -176,11 +173,7 @@ class _CreateButton extends StatelessWidget {
                 child: SizedBox(
                   width: AppSizes.createButton,
                   height: AppSizes.createButton,
-                  child: Icon(
-                    Icons.add,
-                    size: 24,
-                    color: palette.surface,
-                  ),
+                  child: Icon(Icons.add, size: 24, color: palette.surface),
                 ),
               ),
             ),

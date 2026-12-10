@@ -32,10 +32,7 @@ class EmptyState extends StatelessWidget {
       decoration: BoxDecoration(
         color: palette.surface,
         borderRadius: AppRadius.cardBorder,
-        border: Border.all(
-          color: palette.divider,
-          width: AppSizes.borderWidth,
-        ),
+        border: Border.all(color: palette.divider, width: AppSizes.borderWidth),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,

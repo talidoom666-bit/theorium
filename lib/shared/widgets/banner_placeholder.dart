@@ -20,10 +20,7 @@ class BannerPlaceholder extends StatelessWidget {
       decoration: BoxDecoration(
         color: palette.surfaceMuted,
         borderRadius: AppRadius.fieldBorder,
-        border: Border.all(
-          color: palette.divider,
-          width: AppSizes.borderWidth,
-        ),
+        border: Border.all(color: palette.divider, width: AppSizes.borderWidth),
       ),
       child: Text(
         l10n.bannerPlaceholder,
