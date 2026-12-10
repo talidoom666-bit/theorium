@@ -12,6 +12,8 @@ doc/api/
 .idea/
 .history
 *.swp
+lib/l10n/app_localizations.dart
+lib/l10n/app_localizations_*.dart
 
 # Android
 /android/local.properties

@@ -1,0 +1,79 @@
+{
+  "@@locale": "ru",
+  "appTitle": "Вероятно",
+  "@appTitle": {
+    "description": "Название приложения на главном экране"
+  },
+  "navHome": "Главная",
+  "@navHome": {
+    "description": "Название раздела нижней навигации"
+  },
+  "navTheories": "Теории",
+  "@navTheories": {
+    "description": "Название раздела нижней навигации"
+  },
+  "navCreate": "Создать",
+  "@navCreate": {
+    "description": "Подпись центральной кнопки создания теории"
+  },
+  "navAnalytics": "Аналитика",
+  "@navAnalytics": {
+    "description": "Название раздела нижней навигации"
+  },
+  "navSettings": "Настройки",
+  "@navSettings": {
+    "description": "Название раздела нижней навигации"
+  },
+  "homeEmptyTitle": "Пока нет ни одной теории",
+  "@homeEmptyTitle": {
+    "description": "Заголовок пустого состояния главного экрана"
+  },
+  "homeEmptyMessage": "Запишите предположение, вероятность и срок. Приложение поможет проверить, насколько точны ваши прогнозы.",
+  "@homeEmptyMessage": {
+    "description": "Пояснение пустого состояния главного экрана"
+  },
+  "homeCreateAction": "Создать теорию",
+  "@homeCreateAction": {
+    "description": "Кнопка создания первой теории"
+  },
+  "theoriesEmptyTitle": "Список теорий пуст",
+  "@theoriesEmptyTitle": {
+    "description": "Заголовок пустого состояния раздела теорий"
+  },
+  "theoriesEmptyMessage": "Здесь появятся ваши теории: таблица, карточки, фильтры и поиск.",
+  "@theoriesEmptyMessage": {
+    "description": "Пояснение пустого состояния раздела теорий"
+  },
+  "analyticsEmptyTitle": "Данных для анализа пока нет",
+  "@analyticsEmptyTitle": {
+    "description": "Заголовок пустого состояния раздела аналитики"
+  },
+  "analyticsEmptyMessage": "Показатели, калибровка и графики появятся после первых проверенных теорий.",
+  "@analyticsEmptyMessage": {
+    "description": "Пояснение пустого состояния раздела аналитики"
+  },
+  "settingsEmptyTitle": "Раздел наполняется",
+  "@settingsEmptyTitle": {
+    "description": "Заголовок раздела настроек на этапе разработки"
+  },
+  "settingsEmptyMessage": "Здесь появятся тема оформления, напоминания, экспорт и резервная копия.",
+  "@settingsEmptyMessage": {
+    "description": "Пояснение раздела настроек на этапе разработки"
+  },
+  "createTheoryTitle": "Новая теория",
+  "@createTheoryTitle": {
+    "description": "Заголовок экрана создания теории"
+  },
+  "createTheoryEmptyTitle": "Форма готовится",
+  "@createTheoryEmptyTitle": {
+    "description": "Заголовок экрана создания теории на этапе разработки"
+  },
+  "createTheoryEmptyMessage": "Поля теории, вероятность и срок появятся на следующем шаге разработки.",
+  "@createTheoryEmptyMessage": {
+    "description": "Пояснение экрана создания теории на этапе разработки"
+  },
+  "bannerPlaceholder": "Место для баннера",
+  "@bannerPlaceholder": {
+    "description": "Подпись пустого рекламного контейнера"
+  }
+}
