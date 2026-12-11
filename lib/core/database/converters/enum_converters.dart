@@ -6,19 +6,10 @@ class TheoryTypeConverter extends TypeConverter<TheoryType, String> {
   const TheoryTypeConverter();
 
   @override
-  TheoryType fromSql(String fromDb) => switch (fromDb) {
-    'event' => TheoryType.event,
-    'numeric' => TheoryType.numeric,
-    'qualitative' => TheoryType.qualitative,
-    _ => throw ArgumentError.value(fromDb, 'theory_type'),
-  };
+  TheoryType fromSql(String fromDb) => TheoryType.fromCode(fromDb);
 
   @override
-  String toSql(TheoryType value) => switch (value) {
-    TheoryType.event => 'event',
-    TheoryType.numeric => 'numeric',
-    TheoryType.qualitative => 'qualitative',
-  };
+  String toSql(TheoryType value) => value.code;
 }
 
 class DeadlinePrecisionConverter
@@ -26,17 +17,11 @@ class DeadlinePrecisionConverter
   const DeadlinePrecisionConverter();
 
   @override
-  DeadlinePrecision fromSql(String fromDb) => switch (fromDb) {
-    'month' => DeadlinePrecision.month,
-    'year' => DeadlinePrecision.year,
-    _ => throw ArgumentError.value(fromDb, 'deadline_precision'),
-  };
+  DeadlinePrecision fromSql(String fromDb) =>
+      DeadlinePrecision.fromCode(fromDb);
 
   @override
-  String toSql(DeadlinePrecision value) => switch (value) {
-    DeadlinePrecision.month => 'month',
-    DeadlinePrecision.year => 'year',
-  };
+  String toSql(DeadlinePrecision value) => value.code;
 }
 
 class NumericComparisonConverter
@@ -44,25 +29,11 @@ class NumericComparisonConverter
   const NumericComparisonConverter();
 
   @override
-  NumericComparison fromSql(String fromDb) => switch (fromDb) {
-    'exact' => NumericComparison.exact,
-    'relative' => NumericComparison.relative,
-    'absolute' => NumericComparison.absolute,
-    'range' => NumericComparison.range,
-    'gte' => NumericComparison.greaterOrEqual,
-    'lte' => NumericComparison.lessOrEqual,
-    _ => throw ArgumentError.value(fromDb, 'comparison_type'),
-  };
+  NumericComparison fromSql(String fromDb) =>
+      NumericComparison.fromCode(fromDb);
 
   @override
-  String toSql(NumericComparison value) => switch (value) {
-    NumericComparison.exact => 'exact',
-    NumericComparison.relative => 'relative',
-    NumericComparison.absolute => 'absolute',
-    NumericComparison.range => 'range',
-    NumericComparison.greaterOrEqual => 'gte',
-    NumericComparison.lessOrEqual => 'lte',
-  };
+  String toSql(NumericComparison value) => value.code;
 }
 
 class OptionalNumericComparisonConverter
@@ -71,30 +42,20 @@ class OptionalNumericComparisonConverter
 
   @override
   NumericComparison requireFromSql(String fromDb) =>
-      const NumericComparisonConverter().fromSql(fromDb);
+      NumericComparison.fromCode(fromDb);
 
   @override
-  String requireToSql(NumericComparison value) =>
-      const NumericComparisonConverter().toSql(value);
+  String requireToSql(NumericComparison value) => value.code;
 }
 
 class CheckStatusConverter extends TypeConverter<CheckStatus, String> {
   const CheckStatusConverter();
 
   @override
-  CheckStatus fromSql(String fromDb) => switch (fromDb) {
-    'fulfilled' => CheckStatus.fulfilled,
-    'failed' => CheckStatus.failed,
-    'needs_clarification' => CheckStatus.needsClarification,
-    _ => throw ArgumentError.value(fromDb, 'status'),
-  };
+  CheckStatus fromSql(String fromDb) => CheckStatus.fromCode(fromDb);
 
   @override
-  String toSql(CheckStatus value) => switch (value) {
-    CheckStatus.fulfilled => 'fulfilled',
-    CheckStatus.failed => 'failed',
-    CheckStatus.needsClarification => 'needs_clarification',
-  };
+  String toSql(CheckStatus value) => value.code;
 }
 
 class DeadlineComplianceConverter
@@ -102,36 +63,19 @@ class DeadlineComplianceConverter
   const DeadlineComplianceConverter();
 
   @override
-  DeadlineCompliance fromSql(String fromDb) => switch (fromDb) {
-    'on_time' => DeadlineCompliance.onTime,
-    'late' => DeadlineCompliance.late,
-    'early' => DeadlineCompliance.early,
-    'unknown' => DeadlineCompliance.unknown,
-    _ => throw ArgumentError.value(fromDb, 'deadline_compliance'),
-  };
+  DeadlineCompliance fromSql(String fromDb) =>
+      DeadlineCompliance.fromCode(fromDb);
 
   @override
-  String toSql(DeadlineCompliance value) => switch (value) {
-    DeadlineCompliance.onTime => 'on_time',
-    DeadlineCompliance.late => 'late',
-    DeadlineCompliance.early => 'early',
-    DeadlineCompliance.unknown => 'unknown',
-  };
+  String toSql(DeadlineCompliance value) => value.code;
 }
 
 class EvidenceTypeConverter extends TypeConverter<EvidenceType, String> {
   const EvidenceTypeConverter();
 
   @override
-  EvidenceType fromSql(String fromDb) => switch (fromDb) {
-    'text' => EvidenceType.text,
-    'link' => EvidenceType.link,
-    _ => throw ArgumentError.value(fromDb, 'evidence_type'),
-  };
+  EvidenceType fromSql(String fromDb) => EvidenceType.fromCode(fromDb);
 
   @override
-  String toSql(EvidenceType value) => switch (value) {
-    EvidenceType.text => 'text',
-    EvidenceType.link => 'link',
-  };
+  String toSql(EvidenceType value) => value.code;
 }
