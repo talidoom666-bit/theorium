@@ -10,6 +10,12 @@ String formatIsoDate(DateTime value) {
 DateTime dateOnly(DateTime value) =>
     DateTime(value.year, value.month, value.day);
 
+String formatDisplayDate(DateTime value) {
+  final String month = value.month.toString().padLeft(2, '0');
+  final String day = value.day.toString().padLeft(2, '0');
+  return '$day.$month.${value.year}';
+}
+
 DateTime lastDayOfMonth(int year, int month) => DateTime(year, month + 1, 0);
 
 DateTime deadlineDateFor({

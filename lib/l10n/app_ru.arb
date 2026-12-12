@@ -64,13 +64,302 @@
   "@createTheoryTitle": {
     "description": "Заголовок экрана создания теории"
   },
-  "createTheoryEmptyTitle": "Форма готовится",
-  "@createTheoryEmptyTitle": {
-    "description": "Заголовок экрана создания теории на этапе разработки"
+  "formTypeLabel": "Тип теории",
+  "@formTypeLabel": {
+    "description": "Подпись выбора типа теории в форме"
   },
-  "createTheoryEmptyMessage": "Поля теории, вероятность и срок появятся на следующем шаге разработки.",
-  "@createTheoryEmptyMessage": {
-    "description": "Пояснение экрана создания теории на этапе разработки"
+  "theoryTypeEvent": "Событие",
+  "@theoryTypeEvent": {
+    "description": "Тип теории: исполнение события"
+  },
+  "theoryTypeNumeric": "Числовая",
+  "@theoryTypeNumeric": {
+    "description": "Тип теории: числовой прогноз"
+  },
+  "theoryTypeQualitative": "Качественная",
+  "@theoryTypeQualitative": {
+    "description": "Тип теории: качественная оценка по условиям"
+  },
+  "formTitleLabel": "Название",
+  "@formTitleLabel": {
+    "description": "Подпись поля названия теории"
+  },
+  "formTitleHint": "Коротко о том, что вы предполагаете",
+  "@formTitleHint": {
+    "description": "Подсказка поля названия"
+  },
+  "formDescriptionLabel": "Подробное описание",
+  "@formDescriptionLabel": {
+    "description": "Подпись поля описания теории"
+  },
+  "formIdeaDateLabel": "Дата идеи",
+  "@formIdeaDateLabel": {
+    "description": "Подпись поля даты возникновения идеи"
+  },
+  "formProbabilityLabel": "Вероятность исполнения",
+  "@formProbabilityLabel": {
+    "description": "Подпись поля вероятности"
+  },
+  "formProbabilitySuffix": "%",
+  "@formProbabilitySuffix": {
+    "description": "Знак процента рядом с полем вероятности"
+  },
+  "formDeadlineLabel": "Ожидаемый срок",
+  "@formDeadlineLabel": {
+    "description": "Подпись группы полей срока"
+  },
+  "formDeadlineMonth": "Месяц и год",
+  "@formDeadlineMonth": {
+    "description": "Точность срока: месяц и год"
+  },
+  "formDeadlineYear": "Только год",
+  "@formDeadlineYear": {
+    "description": "Точность срока: только год"
+  },
+  "formYearLabel": "Год",
+  "@formYearLabel": {
+    "description": "Подпись поля года"
+  },
+  "formMonthLabel": "Месяц",
+  "@formMonthLabel": {
+    "description": "Подпись поля месяца"
+  },
+  "formDeadlineHint": "Крайний срок: {date}",
+  "@formDeadlineHint": {
+    "description": "Вычисленная крайняя дата теории",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "monthName1": "Январь",
+  "@monthName1": {
+    "description": "Название месяца для выбора срока"
+  },
+  "monthName2": "Февраль",
+  "@monthName2": {
+    "description": "Название месяца для выбора срока"
+  },
+  "monthName3": "Март",
+  "@monthName3": {
+    "description": "Название месяца для выбора срока"
+  },
+  "monthName4": "Апрель",
+  "@monthName4": {
+    "description": "Название месяца для выбора срока"
+  },
+  "monthName5": "Май",
+  "@monthName5": {
+    "description": "Название месяца для выбора срока"
+  },
+  "monthName6": "Июнь",
+  "@monthName6": {
+    "description": "Название месяца для выбора срока"
+  },
+  "monthName7": "Июль",
+  "@monthName7": {
+    "description": "Название месяца для выбора срока"
+  },
+  "monthName8": "Август",
+  "@monthName8": {
+    "description": "Название месяца для выбора срока"
+  },
+  "monthName9": "Сентябрь",
+  "@monthName9": {
+    "description": "Название месяца для выбора срока"
+  },
+  "monthName10": "Октябрь",
+  "@monthName10": {
+    "description": "Название месяца для выбора срока"
+  },
+  "monthName11": "Ноябрь",
+  "@monthName11": {
+    "description": "Название месяца для выбора срока"
+  },
+  "monthName12": "Декабрь",
+  "@monthName12": {
+    "description": "Название месяца для выбора срока"
+  },
+  "formTagsLabel": "Ключевые слова",
+  "@formTagsLabel": {
+    "description": "Подпись поля тегов"
+  },
+  "formTagsHint": "Через запятую: космос, экономика",
+  "@formTagsHint": {
+    "description": "Подсказка поля тегов"
+  },
+  "formCriteriaLabel": "Критерии подтверждения",
+  "@formCriteriaLabel": {
+    "description": "Подпись поля критериев подтверждения"
+  },
+  "formCriterionLabel": "Условие {index}",
+  "@formCriterionLabel": {
+    "description": "Подпись отдельного условия качественной теории",
+    "placeholders": {
+      "index": {
+        "type": "int"
+      }
+    }
+  },
+  "formCriterionAdd": "Добавить условие",
+  "@formCriterionAdd": {
+    "description": "Кнопка добавления условия"
+  },
+  "formCriterionRemove": "Удалить условие",
+  "@formCriterionRemove": {
+    "description": "Кнопка удаления условия"
+  },
+  "formNumericSection": "Параметры числовой теории",
+  "@formNumericSection": {
+    "description": "Заголовок раздела числовых параметров"
+  },
+  "formComparisonLabel": "Тип сравнения",
+  "@formComparisonLabel": {
+    "description": "Подпись поля типа сравнения"
+  },
+  "comparisonExact": "Точное совпадение",
+  "@comparisonExact": {
+    "description": "Тип сравнения: точное совпадение"
+  },
+  "comparisonRelative": "Относительная погрешность",
+  "@comparisonRelative": {
+    "description": "Тип сравнения: относительная погрешность"
+  },
+  "comparisonAbsolute": "Абсолютная погрешность",
+  "@comparisonAbsolute": {
+    "description": "Тип сравнения: абсолютная погрешность"
+  },
+  "comparisonRange": "Диапазон",
+  "@comparisonRange": {
+    "description": "Тип сравнения: попадание в диапазон"
+  },
+  "comparisonGreaterOrEqual": "Не меньше значения",
+  "@comparisonGreaterOrEqual": {
+    "description": "Тип сравнения: не меньше прогноза"
+  },
+  "comparisonLessOrEqual": "Не больше значения",
+  "@comparisonLessOrEqual": {
+    "description": "Тип сравнения: не больше прогноза"
+  },
+  "formPredictedValueLabel": "Прогнозируемое значение",
+  "@formPredictedValueLabel": {
+    "description": "Подпись поля прогнозируемого значения"
+  },
+  "formMeasurementUnitLabel": "Единица измерения",
+  "@formMeasurementUnitLabel": {
+    "description": "Подпись поля единицы измерения"
+  },
+  "formRelativeThresholdLabel": "Минимальная точность, %",
+  "@formRelativeThresholdLabel": {
+    "description": "Подпись порога относительной точности"
+  },
+  "formAbsoluteToleranceLabel": "Допустимая погрешность",
+  "@formAbsoluteToleranceLabel": {
+    "description": "Подпись абсолютной погрешности"
+  },
+  "formRangeMinLabel": "Нижняя граница",
+  "@formRangeMinLabel": {
+    "description": "Подпись нижней границы диапазона"
+  },
+  "formRangeMaxLabel": "Верхняя граница",
+  "@formRangeMaxLabel": {
+    "description": "Подпись верхней границы диапазона"
+  },
+  "formRangeHint": "Допустимый интервал: {from} – {to} {unit}",
+  "@formRangeHint": {
+    "description": "Предпросмотр допустимого интервала",
+    "placeholders": {
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      },
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "formSave": "Сохранить",
+  "@formSave": {
+    "description": "Кнопка сохранения теории"
+  },
+  "formSaved": "Теория создана",
+  "@formSaved": {
+    "description": "Сообщение после успешного создания теории"
+  },
+  "formDiscardTitle": "Отменить ввод?",
+  "@formDiscardTitle": {
+    "description": "Заголовок подтверждения выхода из формы"
+  },
+  "formDiscardMessage": "Введённые данные не сохранятся.",
+  "@formDiscardMessage": {
+    "description": "Пояснение к подтверждению выхода из формы"
+  },
+  "formDiscardConfirm": "Выйти",
+  "@formDiscardConfirm": {
+    "description": "Кнопка выхода без сохранения"
+  },
+  "formDiscardStay": "Продолжить ввод",
+  "@formDiscardStay": {
+    "description": "Кнопка возврата к форме"
+  },
+  "errorTitleLength": "Название должно содержать от 1 до 200 символов",
+  "@errorTitleLength": {
+    "description": "Ошибка длины названия"
+  },
+  "errorProbabilityRange": "Вероятность должна быть от 0 до 100",
+  "@errorProbabilityRange": {
+    "description": "Ошибка диапазона вероятности"
+  },
+  "errorYearRange": "Год должен быть от 1900 до 2200",
+  "@errorYearRange": {
+    "description": "Ошибка диапазона года"
+  },
+  "errorMonthRange": "Выберите месяц срока",
+  "@errorMonthRange": {
+    "description": "Ошибка выбора месяца"
+  },
+  "errorNumericRequired": "Заполните тип сравнения и прогнозируемое значение",
+  "@errorNumericRequired": {
+    "description": "Ошибка незаполненных числовых параметров"
+  },
+  "errorRelativeThresholdRequired": "Укажите минимальную точность",
+  "@errorRelativeThresholdRequired": {
+    "description": "Ошибка отсутствия порога точности"
+  },
+  "errorRelativeThresholdRange": "Точность должна быть от 80 до 100",
+  "@errorRelativeThresholdRange": {
+    "description": "Ошибка диапазона порога точности"
+  },
+  "errorZeroPrediction": "При прогнозе 0 относительная погрешность недоступна",
+  "@errorZeroPrediction": {
+    "description": "Ошибка сочетания нулевого прогноза и относительной погрешности"
+  },
+  "errorAbsoluteToleranceRequired": "Укажите допустимую погрешность",
+  "@errorAbsoluteToleranceRequired": {
+    "description": "Ошибка отсутствия абсолютной погрешности"
+  },
+  "errorAbsoluteToleranceNegative": "Погрешность не может быть отрицательной",
+  "@errorAbsoluteToleranceNegative": {
+    "description": "Ошибка отрицательной погрешности"
+  },
+  "errorRangeBoundsRequired": "Укажите обе границы диапазона",
+  "@errorRangeBoundsRequired": {
+    "description": "Ошибка незаполненных границ диапазона"
+  },
+  "errorRangeBoundsOrder": "Нижняя граница больше верхней",
+  "@errorRangeBoundsOrder": {
+    "description": "Ошибка порядка границ диапазона"
+  },
+  "errorCriterionLength": "Условие должно быть не длиннее 500 символов",
+  "@errorCriterionLength": {
+    "description": "Ошибка длины условия"
+  },
+  "errorTagLength": "Ключевое слово должно быть не длиннее 50 символов",
+  "@errorTagLength": {
+    "description": "Ошибка длины ключевого слова"
   },
   "bannerPlaceholder": "Место для баннера",
   "@bannerPlaceholder": {
