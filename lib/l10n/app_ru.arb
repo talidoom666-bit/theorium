@@ -44,6 +44,70 @@
   "@theoriesEmptyMessage": {
     "description": "Пояснение пустого состояния раздела теорий"
   },
+  "theoriesViewCards": "Карточки",
+  "@theoriesViewCards": {
+    "description": "Название режима списка теорий: карточки"
+  },
+  "theoriesViewTable": "Таблица",
+  "@theoriesViewTable": {
+    "description": "Название режима списка теорий: компактная таблица"
+  },
+  "theoriesLoadTitle": "Не удалось загрузить теории",
+  "@theoriesLoadTitle": {
+    "description": "Заголовок ошибки загрузки списка теорий"
+  },
+  "theoriesLoadErrorMessage": "Повторите попытку позже.",
+  "@theoriesLoadErrorMessage": {
+    "description": "Пояснение ошибки загрузки списка теорий"
+  },
+  "tableTitle": "Название",
+  "@tableTitle": {
+    "description": "Заголовок столбца таблицы теорий"
+  },
+  "tableIdeaDate": "Дата идеи",
+  "@tableIdeaDate": {
+    "description": "Заголовок столбца таблицы теорий"
+  },
+  "tableDeadline": "Срок",
+  "@tableDeadline": {
+    "description": "Заголовок столбца таблицы теорий"
+  },
+  "tableProbability": "Вероятность",
+  "@tableProbability": {
+    "description": "Заголовок столбца таблицы теорий"
+  },
+  "tableStatus": "Статус",
+  "@tableStatus": {
+    "description": "Заголовок столбца таблицы теорий"
+  },
+  "tableAccuracy": "Точность",
+  "@tableAccuracy": {
+    "description": "Заголовок столбца таблицы теорий"
+  },
+  "statusFulfilled": "Исполнилось",
+  "@statusFulfilled": {
+    "description": "Статус теории: исполнение подтверждено"
+  },
+  "statusFailed": "Не исполнилось",
+  "@statusFailed": {
+    "description": "Статус теории: исполнение не подтверждено"
+  },
+  "statusNeedsClarification": "Необходимо уточнить",
+  "@statusNeedsClarification": {
+    "description": "Статус теории: недостаточно данных для результата"
+  },
+  "statusNotChecked": "Не проверялось",
+  "@statusNotChecked": {
+    "description": "Статус теории: проверок ещё не было"
+  },
+  "deadlineOverdue": "Просрочено",
+  "@deadlineOverdue": {
+    "description": "Признак просроченного срока теории"
+  },
+  "valueAbsent": "—",
+  "@valueAbsent": {
+    "description": "Прочерк вместо отсутствующего значения"
+  },
   "analyticsEmptyTitle": "Данных для анализа пока нет",
   "@analyticsEmptyTitle": {
     "description": "Заголовок пустого состояния раздела аналитики"

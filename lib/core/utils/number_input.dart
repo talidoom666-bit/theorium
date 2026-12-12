@@ -20,3 +20,8 @@ String formatDecimal(double value) {
   }
   return value.toString();
 }
+
+String formatPercentValue(double value) {
+  final double rounded = (value * 10).roundToDouble() / 10;
+  return formatDecimal(rounded);
+}

@@ -8,6 +8,7 @@ class TheorySummary {
     required this.title,
     required this.type,
     required this.probability,
+    required this.ideaDate,
     required this.deadlineDate,
     required this.deadlinePrecision,
     required this.expectedYear,
@@ -22,6 +23,7 @@ class TheorySummary {
   final String title;
   final TheoryType type;
   final int probability;
+  final DateTime ideaDate;
   final DateTime deadlineDate;
   final DeadlinePrecision deadlinePrecision;
   final int expectedYear;

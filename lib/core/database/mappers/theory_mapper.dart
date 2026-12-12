@@ -1,9 +1,11 @@
 import 'dart:convert';
 
+import '../../../shared/models/enums.dart';
 import '../../../shared/models/tag.dart';
 import '../../../shared/models/theory.dart';
 import '../../../shared/models/theory_check.dart';
 import '../../../shared/models/theory_revision.dart';
+import '../../../shared/models/theory_summary.dart';
 import '../database.dart';
 
 Tag mapTagRow(TagRow row) =>
@@ -57,6 +59,34 @@ TheoryCheck mapCheckRow(TheoryCheckRow row) {
     deadlineCompliance: row.deadlineCompliance,
     userComment: row.userComment,
     evaluatedRevisionId: row.evaluatedRevisionId,
+  );
+}
+
+TheorySummary mapTheorySummary(
+  TheoryRow row, {
+  TheoryCheckRow? latestCheck,
+  List<Tag> tags = const <Tag>[],
+  required DateTime today,
+}) {
+  final DateTime deadlineDate = DateTime.parse(row.deadlineDate);
+  final bool isOverdue =
+      deadlineDate.isBefore(today) &&
+      (latestCheck == null ||
+          latestCheck.status == CheckStatus.needsClarification);
+  return TheorySummary(
+    id: row.id,
+    title: row.title,
+    type: row.theoryType,
+    probability: row.probability,
+    ideaDate: DateTime.parse(row.ideaDate),
+    deadlineDate: deadlineDate,
+    deadlinePrecision: row.deadlinePrecision,
+    expectedYear: row.expectedYear,
+    expectedMonth: row.expectedMonth,
+    tags: tags,
+    latestCheck: latestCheck == null ? null : mapCheckRow(latestCheck),
+    isOverdue: isOverdue,
+    createdAt: DateTime.parse(row.createdAt),
   );
 }
 
